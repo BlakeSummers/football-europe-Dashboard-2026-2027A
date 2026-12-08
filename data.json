@@ -2,7 +2,7 @@
   "competition": "UEFA Champions League",
   "season": 2026,
   "seasonLabel": "2026-27",
-  "updatedAt": "2026-12-07T20:45:08Z",
+  "updatedAt": "2026-12-08T19:30:31Z",
   "source": "API Ninjas Football API",
   "standings": [
     {
@@ -5472,10 +5472,10 @@
       "leg": null,
       "date": "2026-12-08",
       "start_time": "2026-12-08T17:45:00Z",
-      "status": "scheduled",
-      "status_detail": null,
-      "period": null,
-      "clock": null,
+      "status": "in_progress",
+      "status_detail": "This field is for premium subscribers only.",
+      "period": "This field is for premium subscribers only.",
+      "clock": "This field is for premium subscribers only.",
       "home_team": {
         "team_id": "soccer-viking-fk",
         "name": "Viking FK",
@@ -5486,11 +5486,11 @@
         "name": "Feyenoord Rotterdam",
         "abbreviation": "FEY"
       },
-      "home_score": null,
-      "away_score": null,
-      "period_scores": null,
-      "penalty_scores": null,
-      "aggregate_scores": null,
+      "home_score": "This field is for premium subscribers only.",
+      "away_score": "This field is for premium subscribers only.",
+      "period_scores": "This field is for premium subscribers only.",
+      "penalty_scores": "This field is for premium subscribers only.",
+      "aggregate_scores": "This field is for premium subscribers only.",
       "decided_in": null,
       "winner": null,
       "venue": {
@@ -5501,7 +5501,9 @@
       },
       "neutral_site": false,
       "original_date": null,
-      "updated_at": "2026-10-28T04:01:32Z"
+      "updated_at": "2026-12-08T19:30:01Z",
+      "hits": "This field is for premium subscribers only.",
+      "errors": "This field is for premium subscribers only."
     },
     {
       "game_id": "ucl-20261208-sab-vil",
@@ -5514,10 +5516,10 @@
       "leg": null,
       "date": "2026-12-08",
       "start_time": "2026-12-08T17:45:00Z",
-      "status": "scheduled",
-      "status_detail": null,
-      "period": null,
-      "clock": null,
+      "status": "in_progress",
+      "status_detail": "This field is for premium subscribers only.",
+      "period": "This field is for premium subscribers only.",
+      "clock": "This field is for premium subscribers only.",
       "home_team": {
         "team_id": "soccer-villarreal",
         "name": "Villarreal",
@@ -5528,11 +5530,11 @@
         "name": "Sabah FK",
         "abbreviation": "SAB"
       },
-      "home_score": null,
-      "away_score": null,
-      "period_scores": null,
-      "penalty_scores": null,
-      "aggregate_scores": null,
+      "home_score": "This field is for premium subscribers only.",
+      "away_score": "This field is for premium subscribers only.",
+      "period_scores": "This field is for premium subscribers only.",
+      "penalty_scores": "This field is for premium subscribers only.",
+      "aggregate_scores": "This field is for premium subscribers only.",
       "decided_in": null,
       "winner": null,
       "venue": {
@@ -5543,7 +5545,9 @@
       },
       "neutral_site": false,
       "original_date": null,
-      "updated_at": "2026-10-28T04:01:32Z"
+      "updated_at": "2026-12-08T19:30:01Z",
+      "hits": "This field is for premium subscribers only.",
+      "errors": "This field is for premium subscribers only."
     },
     {
       "game_id": "ucl-20261208-bru-nap",
