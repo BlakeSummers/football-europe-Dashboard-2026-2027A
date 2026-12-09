@@ -2,9 +2,33 @@
   "competition": "UEFA Champions League",
   "season": 2026,
   "seasonLabel": "2026-27",
-  "updatedAt": "2026-12-08T19:30:31Z",
+  "updatedAt": "2026-12-09T22:25:49Z",
   "source": "API Ninjas Football API",
   "standings": [
+    {
+      "league": "ucl",
+      "sport": "soccer",
+      "season": 2026,
+      "season_label": "2026-27",
+      "team": {
+        "team_id": "soccer-barcelona",
+        "name": "Barcelona",
+        "abbreviation": "BAR"
+      },
+      "conference": null,
+      "division": null,
+      "games_played": 6,
+      "wins": 5,
+      "draws": 0,
+      "losses": 1,
+      "points": 15,
+      "goals_for": 20,
+      "goals_against": 8,
+      "goal_difference": 12,
+      "league_rank": 1,
+      "qualification": "Qualifies for round of 16",
+      "final": false
+    },
     {
       "league": "ucl",
       "sport": "soccer",
@@ -25,7 +49,7 @@
       "goals_for": 18,
       "goals_against": 8,
       "goal_difference": 10,
-      "league_rank": 1,
+      "league_rank": 2,
       "qualification": "Qualifies for round of 16",
       "final": false
     },
@@ -41,15 +65,15 @@
       },
       "conference": null,
       "division": null,
-      "games_played": 5,
+      "games_played": 6,
       "wins": 4,
-      "draws": 1,
+      "draws": 2,
       "losses": 0,
-      "points": 13,
-      "goals_for": 22,
-      "goals_against": 7,
+      "points": 14,
+      "goals_for": 23,
+      "goals_against": 8,
       "goal_difference": 15,
-      "league_rank": 2,
+      "league_rank": 3,
       "qualification": "Qualifies for round of 16",
       "final": false
     },
@@ -65,15 +89,15 @@
       },
       "conference": null,
       "division": null,
-      "games_played": 5,
+      "games_played": 6,
       "wins": 4,
-      "draws": 0,
+      "draws": 1,
       "losses": 1,
-      "points": 12,
+      "points": 13,
       "goals_for": 20,
       "goals_against": 6,
       "goal_difference": 14,
-      "league_rank": 3,
+      "league_rank": 4,
       "qualification": "Qualifies for round of 16",
       "final": false
     },
@@ -83,21 +107,21 @@
       "season": 2026,
       "season_label": "2026-27",
       "team": {
-        "team_id": "soccer-barcelona",
-        "name": "Barcelona",
-        "abbreviation": "BAR"
+        "team_id": "soccer-real-betis",
+        "name": "Real Betis",
+        "abbreviation": "BET"
       },
       "conference": null,
       "division": null,
-      "games_played": 5,
+      "games_played": 6,
       "wins": 4,
-      "draws": 0,
+      "draws": 1,
       "losses": 1,
-      "points": 12,
-      "goals_for": 18,
-      "goals_against": 7,
-      "goal_difference": 11,
-      "league_rank": 4,
+      "points": 13,
+      "goals_for": 10,
+      "goals_against": 6,
+      "goal_difference": 4,
+      "league_rank": 5,
       "qualification": "Qualifies for round of 16",
       "final": false
     },
@@ -121,30 +145,6 @@
       "goals_for": 17,
       "goals_against": 10,
       "goal_difference": 7,
-      "league_rank": 5,
-      "qualification": "Qualifies for round of 16",
-      "final": false
-    },
-    {
-      "league": "ucl",
-      "sport": "soccer",
-      "season": 2026,
-      "season_label": "2026-27",
-      "team": {
-        "team_id": "soccer-real-betis",
-        "name": "Real Betis",
-        "abbreviation": "BET"
-      },
-      "conference": null,
-      "division": null,
-      "games_played": 5,
-      "wins": 4,
-      "draws": 0,
-      "losses": 1,
-      "points": 12,
-      "goals_for": 10,
-      "goals_against": 6,
-      "goal_difference": 4,
       "league_rank": 6,
       "qualification": "Qualifies for round of 16",
       "final": false
@@ -179,20 +179,20 @@
       "season": 2026,
       "season_label": "2026-27",
       "team": {
-        "team_id": "soccer-manchester-city",
-        "name": "Manchester City",
-        "abbreviation": "MNC"
+        "team_id": "soccer-sporting-cp",
+        "name": "Sporting CP",
+        "abbreviation": "SCP"
       },
       "conference": null,
       "division": null,
-      "games_played": 5,
+      "games_played": 6,
       "wins": 3,
-      "draws": 1,
+      "draws": 2,
       "losses": 1,
-      "points": 10,
-      "goals_for": 14,
-      "goals_against": 9,
-      "goal_difference": 5,
+      "points": 11,
+      "goals_for": 10,
+      "goals_against": 6,
+      "goal_difference": 4,
       "league_rank": 8,
       "qualification": "Qualifies for round of 16",
       "final": false
@@ -203,21 +203,45 @@
       "season": 2026,
       "season_label": "2026-27",
       "team": {
-        "team_id": "soccer-sporting-cp",
-        "name": "Sporting CP",
-        "abbreviation": "SCP"
+        "team_id": "soccer-aston-villa",
+        "name": "Aston Villa",
+        "abbreviation": "AVL"
       },
       "conference": null,
       "division": null,
-      "games_played": 5,
+      "games_played": 6,
       "wins": 3,
       "draws": 1,
-      "losses": 1,
+      "losses": 2,
       "points": 10,
-      "goals_for": 10,
-      "goals_against": 6,
-      "goal_difference": 4,
+      "goals_for": 13,
+      "goals_against": 8,
+      "goal_difference": 5,
       "league_rank": 9,
+      "qualification": "Knockout phase playoffs - seeded",
+      "final": false
+    },
+    {
+      "league": "ucl",
+      "sport": "soccer",
+      "season": 2026,
+      "season_label": "2026-27",
+      "team": {
+        "team_id": "soccer-manchester-city",
+        "name": "Manchester City",
+        "abbreviation": "MNC"
+      },
+      "conference": null,
+      "division": null,
+      "games_played": 6,
+      "wins": 3,
+      "draws": 1,
+      "losses": 2,
+      "points": 10,
+      "goals_for": 15,
+      "goals_against": 11,
+      "goal_difference": 4,
+      "league_rank": 10,
       "qualification": "Knockout phase playoffs - seeded",
       "final": false
     },
@@ -241,7 +265,7 @@
       "goals_for": 8,
       "goals_against": 6,
       "goal_difference": 2,
-      "league_rank": 10,
+      "league_rank": 11,
       "qualification": "Knockout phase playoffs - seeded",
       "final": false
     },
@@ -251,21 +275,21 @@
       "season": 2026,
       "season_label": "2026-27",
       "team": {
-        "team_id": "soccer-aston-villa",
-        "name": "Aston Villa",
-        "abbreviation": "AVL"
+        "team_id": "soccer-galatasaray",
+        "name": "Galatasaray",
+        "abbreviation": "GAL"
       },
       "conference": null,
       "division": null,
-      "games_played": 5,
+      "games_played": 6,
       "wins": 3,
-      "draws": 0,
+      "draws": 1,
       "losses": 2,
-      "points": 9,
+      "points": 10,
       "goals_for": 12,
-      "goals_against": 7,
-      "goal_difference": 5,
-      "league_rank": 11,
+      "goals_against": 12,
+      "goal_difference": 0,
+      "league_rank": 12,
       "qualification": "Knockout phase playoffs - seeded",
       "final": false
     },
@@ -289,7 +313,7 @@
       "goals_for": 10,
       "goals_against": 6,
       "goal_difference": 4,
-      "league_rank": 12,
+      "league_rank": 13,
       "qualification": "Knockout phase playoffs - seeded",
       "final": false
     },
@@ -305,15 +329,15 @@
       },
       "conference": null,
       "division": null,
-      "games_played": 5,
+      "games_played": 6,
       "wins": 3,
       "draws": 0,
-      "losses": 2,
+      "losses": 3,
       "points": 9,
-      "goals_for": 11,
-      "goals_against": 10,
-      "goal_difference": 1,
-      "league_rank": 13,
+      "goals_for": 12,
+      "goals_against": 12,
+      "goal_difference": 0,
+      "league_rank": 14,
       "qualification": "Knockout phase playoffs - seeded",
       "final": false
     },
@@ -323,21 +347,21 @@
       "season": 2026,
       "season_label": "2026-27",
       "team": {
-        "team_id": "soccer-galatasaray",
-        "name": "Galatasaray",
-        "abbreviation": "GAL"
+        "team_id": "soccer-villarreal",
+        "name": "Villarreal",
+        "abbreviation": "VIL"
       },
       "conference": null,
       "division": null,
-      "games_played": 5,
+      "games_played": 6,
       "wins": 3,
       "draws": 0,
-      "losses": 2,
+      "losses": 3,
       "points": 9,
-      "goals_for": 9,
-      "goals_against": 9,
-      "goal_difference": 0,
-      "league_rank": 14,
+      "goals_for": 13,
+      "goals_against": 16,
+      "goal_difference": -3,
+      "league_rank": 15,
       "qualification": "Knockout phase playoffs - seeded",
       "final": false
     },
@@ -353,16 +377,40 @@
       },
       "conference": null,
       "division": null,
-      "games_played": 5,
+      "games_played": 6,
       "wins": 2,
       "draws": 2,
-      "losses": 1,
+      "losses": 2,
       "points": 8,
-      "goals_for": 13,
-      "goals_against": 7,
-      "goal_difference": 6,
-      "league_rank": 15,
+      "goals_for": 16,
+      "goals_against": 12,
+      "goal_difference": 4,
+      "league_rank": 16,
       "qualification": "Knockout phase playoffs - seeded",
+      "final": false
+    },
+    {
+      "league": "ucl",
+      "sport": "soccer",
+      "season": 2026,
+      "season_label": "2026-27",
+      "team": {
+        "team_id": "soccer-manchester-united",
+        "name": "Manchester United",
+        "abbreviation": "MAN"
+      },
+      "conference": null,
+      "division": null,
+      "games_played": 6,
+      "wins": 2,
+      "draws": 2,
+      "losses": 2,
+      "points": 8,
+      "goals_for": 11,
+      "goals_against": 11,
+      "goal_difference": 0,
+      "league_rank": 17,
+      "qualification": "Knockout phase playoffs - unseeded",
       "final": false
     },
     {
@@ -385,8 +433,32 @@
       "goals_for": 7,
       "goals_against": 11,
       "goal_difference": -4,
-      "league_rank": 16,
-      "qualification": "Knockout phase playoffs - seeded",
+      "league_rank": 18,
+      "qualification": "Knockout phase playoffs - unseeded",
+      "final": false
+    },
+    {
+      "league": "ucl",
+      "sport": "soccer",
+      "season": 2026,
+      "season_label": "2026-27",
+      "team": {
+        "team_id": "soccer-shakhtar-donetsk",
+        "name": "Shakhtar Donetsk",
+        "abbreviation": "SHK"
+      },
+      "conference": null,
+      "division": null,
+      "games_played": 6,
+      "wins": 2,
+      "draws": 1,
+      "losses": 3,
+      "points": 7,
+      "goals_for": 7,
+      "goals_against": 5,
+      "goal_difference": 2,
+      "league_rank": 19,
+      "qualification": "Knockout phase playoffs - unseeded",
       "final": false
     },
     {
@@ -409,7 +481,7 @@
       "goals_for": 7,
       "goals_against": 6,
       "goal_difference": 1,
-      "league_rank": 17,
+      "league_rank": 20,
       "qualification": "Knockout phase playoffs - unseeded",
       "final": false
     },
@@ -433,7 +505,7 @@
       "goals_for": 6,
       "goals_against": 5,
       "goal_difference": 1,
-      "league_rank": 18,
+      "league_rank": 21,
       "qualification": "Knockout phase playoffs - unseeded",
       "final": false
     },
@@ -443,21 +515,69 @@
       "season": 2026,
       "season_label": "2026-27",
       "team": {
-        "team_id": "soccer-manchester-united",
-        "name": "Manchester United",
-        "abbreviation": "MAN"
+        "team_id": "soccer-viking-fk",
+        "name": "Viking FK",
+        "abbreviation": "VFK"
       },
       "conference": null,
       "division": null,
-      "games_played": 5,
+      "games_played": 6,
       "wins": 2,
       "draws": 1,
-      "losses": 2,
+      "losses": 3,
+      "points": 7,
+      "goals_for": 12,
+      "goals_against": 14,
+      "goal_difference": -2,
+      "league_rank": 22,
+      "qualification": "Knockout phase playoffs - unseeded",
+      "final": false
+    },
+    {
+      "league": "ucl",
+      "sport": "soccer",
+      "season": 2026,
+      "season_label": "2026-27",
+      "team": {
+        "team_id": "soccer-napoli",
+        "name": "Napoli",
+        "abbreviation": "NAP"
+      },
+      "conference": null,
+      "division": null,
+      "games_played": 6,
+      "wins": 2,
+      "draws": 1,
+      "losses": 3,
       "points": 7,
       "goals_for": 10,
-      "goals_against": 10,
-      "goal_difference": 0,
-      "league_rank": 19,
+      "goals_against": 14,
+      "goal_difference": -4,
+      "league_rank": 23,
+      "qualification": "Knockout phase playoffs - unseeded",
+      "final": false
+    },
+    {
+      "league": "ucl",
+      "sport": "soccer",
+      "season": 2026,
+      "season_label": "2026-27",
+      "team": {
+        "team_id": "soccer-rb-leipzig",
+        "name": "RB Leipzig",
+        "abbreviation": "RBL"
+      },
+      "conference": null,
+      "division": null,
+      "games_played": 6,
+      "wins": 2,
+      "draws": 1,
+      "losses": 3,
+      "points": 7,
+      "goals_for": 9,
+      "goals_against": 13,
+      "goal_difference": -4,
+      "league_rank": 24,
       "qualification": "Knockout phase playoffs - unseeded",
       "final": false
     },
@@ -481,8 +601,32 @@
       "goals_for": 5,
       "goals_against": 9,
       "goal_difference": -4,
-      "league_rank": 20,
-      "qualification": "Knockout phase playoffs - unseeded",
+      "league_rank": 25,
+      "qualification": "Eliminated",
+      "final": false
+    },
+    {
+      "league": "ucl",
+      "sport": "soccer",
+      "season": 2026,
+      "season_label": "2026-27",
+      "team": {
+        "team_id": "soccer-as-roma",
+        "name": "AS Roma",
+        "abbreviation": "ROMA"
+      },
+      "conference": null,
+      "division": null,
+      "games_played": 6,
+      "wins": 1,
+      "draws": 3,
+      "losses": 2,
+      "points": 6,
+      "goals_for": 12,
+      "goals_against": 10,
+      "goal_difference": 2,
+      "league_rank": 26,
+      "qualification": "Eliminated",
       "final": false
     },
     {
@@ -505,8 +649,8 @@
       "goals_for": 10,
       "goals_against": 10,
       "goal_difference": 0,
-      "league_rank": 21,
-      "qualification": "Knockout phase playoffs - unseeded",
+      "league_rank": 27,
+      "qualification": "Eliminated",
       "final": false
     },
     {
@@ -529,151 +673,31 @@
       "goals_for": 7,
       "goals_against": 7,
       "goal_difference": 0,
-      "league_rank": 22,
-      "qualification": "Knockout phase playoffs - unseeded",
-      "final": false
-    },
-    {
-      "league": "ucl",
-      "sport": "soccer",
-      "season": 2026,
-      "season_label": "2026-27",
-      "team": {
-        "team_id": "soccer-rb-leipzig",
-        "name": "RB Leipzig",
-        "abbreviation": "RBL"
-      },
-      "conference": null,
-      "division": null,
-      "games_played": 5,
-      "wins": 2,
-      "draws": 0,
-      "losses": 3,
-      "points": 6,
-      "goals_for": 8,
-      "goals_against": 12,
-      "goal_difference": -4,
-      "league_rank": 23,
-      "qualification": "Knockout phase playoffs - unseeded",
-      "final": false
-    },
-    {
-      "league": "ucl",
-      "sport": "soccer",
-      "season": 2026,
-      "season_label": "2026-27",
-      "team": {
-        "team_id": "soccer-villarreal",
-        "name": "Villarreal",
-        "abbreviation": "VIL"
-      },
-      "conference": null,
-      "division": null,
-      "games_played": 5,
-      "wins": 2,
-      "draws": 0,
-      "losses": 3,
-      "points": 6,
-      "goals_for": 9,
-      "goals_against": 14,
-      "goal_difference": -5,
-      "league_rank": 24,
-      "qualification": "Knockout phase playoffs - unseeded",
-      "final": false
-    },
-    {
-      "league": "ucl",
-      "sport": "soccer",
-      "season": 2026,
-      "season_label": "2026-27",
-      "team": {
-        "team_id": "soccer-as-roma",
-        "name": "AS Roma",
-        "abbreviation": "ROMA"
-      },
-      "conference": null,
-      "division": null,
-      "games_played": 5,
-      "wins": 1,
-      "draws": 2,
-      "losses": 2,
-      "points": 5,
-      "goals_for": 12,
-      "goals_against": 10,
-      "goal_difference": 2,
-      "league_rank": 25,
-      "qualification": "Eliminated",
-      "final": false
-    },
-    {
-      "league": "ucl",
-      "sport": "soccer",
-      "season": 2026,
-      "season_label": "2026-27",
-      "team": {
-        "team_id": "soccer-shakhtar-donetsk",
-        "name": "Shakhtar Donetsk",
-        "abbreviation": "SHK"
-      },
-      "conference": null,
-      "division": null,
-      "games_played": 5,
-      "wins": 1,
-      "draws": 1,
-      "losses": 3,
-      "points": 4,
-      "goals_for": 4,
-      "goals_against": 5,
-      "goal_difference": -1,
-      "league_rank": 26,
-      "qualification": "Eliminated",
-      "final": false
-    },
-    {
-      "league": "ucl",
-      "sport": "soccer",
-      "season": 2026,
-      "season_label": "2026-27",
-      "team": {
-        "team_id": "soccer-viking-fk",
-        "name": "Viking FK",
-        "abbreviation": "VFK"
-      },
-      "conference": null,
-      "division": null,
-      "games_played": 5,
-      "wins": 1,
-      "draws": 1,
-      "losses": 3,
-      "points": 4,
-      "goals_for": 9,
-      "goals_against": 12,
-      "goal_difference": -3,
-      "league_rank": 27,
-      "qualification": "Eliminated",
-      "final": false
-    },
-    {
-      "league": "ucl",
-      "sport": "soccer",
-      "season": 2026,
-      "season_label": "2026-27",
-      "team": {
-        "team_id": "soccer-napoli",
-        "name": "Napoli",
-        "abbreviation": "NAP"
-      },
-      "conference": null,
-      "division": null,
-      "games_played": 5,
-      "wins": 1,
-      "draws": 1,
-      "losses": 3,
-      "points": 4,
-      "goals_for": 8,
-      "goals_against": 13,
-      "goal_difference": -5,
       "league_rank": 28,
+      "qualification": "Eliminated",
+      "final": false
+    },
+    {
+      "league": "ucl",
+      "sport": "soccer",
+      "season": 2026,
+      "season_label": "2026-27",
+      "team": {
+        "team_id": "soccer-slavia-prague",
+        "name": "Slavia Prague",
+        "abbreviation": "SLP"
+      },
+      "conference": null,
+      "division": null,
+      "games_played": 6,
+      "wins": 1,
+      "draws": 1,
+      "losses": 4,
+      "points": 4,
+      "goals_for": 10,
+      "goals_against": 13,
+      "goal_difference": -3,
+      "league_rank": 29,
       "qualification": "Eliminated",
       "final": false
     },
@@ -697,7 +721,7 @@
       "goals_for": 6,
       "goals_against": 11,
       "goal_difference": -5,
-      "league_rank": 29,
+      "league_rank": 30,
       "qualification": "Eliminated",
       "final": false
     },
@@ -721,7 +745,7 @@
       "goals_for": 4,
       "goals_against": 9,
       "goal_difference": -5,
-      "league_rank": 30,
+      "league_rank": 31,
       "qualification": "Eliminated",
       "final": false
     },
@@ -737,15 +761,15 @@
       },
       "conference": null,
       "division": null,
-      "games_played": 5,
+      "games_played": 6,
       "wins": 1,
-      "draws": 0,
+      "draws": 1,
       "losses": 4,
-      "points": 3,
-      "goals_for": 5,
-      "goals_against": 12,
+      "points": 4,
+      "goals_for": 8,
+      "goals_against": 15,
       "goal_difference": -7,
-      "league_rank": 31,
+      "league_rank": 32,
       "qualification": "Eliminated",
       "final": false
     },
@@ -761,15 +785,15 @@
       },
       "conference": null,
       "division": null,
-      "games_played": 5,
+      "games_played": 6,
       "wins": 1,
       "draws": 0,
-      "losses": 4,
+      "losses": 5,
       "points": 3,
-      "goals_for": 4,
-      "goals_against": 12,
-      "goal_difference": -8,
-      "league_rank": 32,
+      "goals_for": 6,
+      "goals_against": 15,
+      "goal_difference": -9,
+      "league_rank": 33,
       "qualification": "Eliminated",
       "final": false
     },
@@ -785,15 +809,15 @@
       },
       "conference": null,
       "division": null,
-      "games_played": 5,
+      "games_played": 6,
       "wins": 1,
       "draws": 0,
-      "losses": 4,
+      "losses": 5,
       "points": 3,
-      "goals_for": 5,
-      "goals_against": 14,
-      "goal_difference": -9,
-      "league_rank": 33,
+      "goals_for": 7,
+      "goals_against": 18,
+      "goal_difference": -11,
+      "league_rank": 34,
       "qualification": "Eliminated",
       "final": false
     },
@@ -817,30 +841,6 @@
       "goals_for": 5,
       "goals_against": 19,
       "goal_difference": -14,
-      "league_rank": 34,
-      "qualification": "Eliminated",
-      "final": false
-    },
-    {
-      "league": "ucl",
-      "sport": "soccer",
-      "season": 2026,
-      "season_label": "2026-27",
-      "team": {
-        "team_id": "soccer-slavia-prague",
-        "name": "Slavia Prague",
-        "abbreviation": "SLP"
-      },
-      "conference": null,
-      "division": null,
-      "games_played": 5,
-      "wins": 0,
-      "draws": 1,
-      "losses": 4,
-      "points": 1,
-      "goals_for": 5,
-      "goals_against": 10,
-      "goal_difference": -5,
       "league_rank": 35,
       "qualification": "Eliminated",
       "final": false
@@ -857,14 +857,14 @@
       },
       "conference": null,
       "division": null,
-      "games_played": 5,
+      "games_played": 6,
       "wins": 0,
       "draws": 0,
-      "losses": 5,
+      "losses": 6,
       "points": 0,
       "goals_for": 1,
-      "goals_against": 19,
-      "goal_difference": -18,
+      "goals_against": 22,
+      "goal_difference": -21,
       "league_rank": 36,
       "qualification": "Eliminated",
       "final": false
@@ -5472,10 +5472,10 @@
       "leg": null,
       "date": "2026-12-08",
       "start_time": "2026-12-08T17:45:00Z",
-      "status": "in_progress",
-      "status_detail": "This field is for premium subscribers only.",
-      "period": "This field is for premium subscribers only.",
-      "clock": "This field is for premium subscribers only.",
+      "status": "final",
+      "status_detail": null,
+      "period": 2,
+      "clock": null,
       "home_team": {
         "team_id": "soccer-viking-fk",
         "name": "Viking FK",
@@ -5486,13 +5486,22 @@
         "name": "Feyenoord Rotterdam",
         "abbreviation": "FEY"
       },
-      "home_score": "This field is for premium subscribers only.",
-      "away_score": "This field is for premium subscribers only.",
-      "period_scores": "This field is for premium subscribers only.",
-      "penalty_scores": "This field is for premium subscribers only.",
-      "aggregate_scores": "This field is for premium subscribers only.",
-      "decided_in": null,
-      "winner": null,
+      "home_score": 3,
+      "away_score": 2,
+      "period_scores": {
+        "home": [
+          2,
+          1
+        ],
+        "away": [
+          1,
+          1
+        ]
+      },
+      "penalty_scores": null,
+      "aggregate_scores": null,
+      "decided_in": "regulation",
+      "winner": "soccer-viking-fk",
       "venue": {
         "name": "Viking Stadion",
         "city": "Stavanger",
@@ -5501,9 +5510,7 @@
       },
       "neutral_site": false,
       "original_date": null,
-      "updated_at": "2026-12-08T19:30:01Z",
-      "hits": "This field is for premium subscribers only.",
-      "errors": "This field is for premium subscribers only."
+      "updated_at": "2026-12-08T19:40:01Z"
     },
     {
       "game_id": "ucl-20261208-sab-vil",
@@ -5516,10 +5523,10 @@
       "leg": null,
       "date": "2026-12-08",
       "start_time": "2026-12-08T17:45:00Z",
-      "status": "in_progress",
-      "status_detail": "This field is for premium subscribers only.",
-      "period": "This field is for premium subscribers only.",
-      "clock": "This field is for premium subscribers only.",
+      "status": "final",
+      "status_detail": null,
+      "period": 2,
+      "clock": null,
       "home_team": {
         "team_id": "soccer-villarreal",
         "name": "Villarreal",
@@ -5530,13 +5537,22 @@
         "name": "Sabah FK",
         "abbreviation": "SAB"
       },
-      "home_score": "This field is for premium subscribers only.",
-      "away_score": "This field is for premium subscribers only.",
-      "period_scores": "This field is for premium subscribers only.",
-      "penalty_scores": "This field is for premium subscribers only.",
-      "aggregate_scores": "This field is for premium subscribers only.",
-      "decided_in": null,
-      "winner": null,
+      "home_score": 4,
+      "away_score": 2,
+      "period_scores": {
+        "home": [
+          2,
+          2
+        ],
+        "away": [
+          1,
+          1
+        ]
+      },
+      "penalty_scores": null,
+      "aggregate_scores": null,
+      "decided_in": "regulation",
+      "winner": "soccer-villarreal",
       "venue": {
         "name": "Estadio de la Cerámica",
         "city": "Villarreal",
@@ -5545,9 +5561,7 @@
       },
       "neutral_site": false,
       "original_date": null,
-      "updated_at": "2026-12-08T19:30:01Z",
-      "hits": "This field is for premium subscribers only.",
-      "errors": "This field is for premium subscribers only."
+      "updated_at": "2026-12-08T19:41:31Z"
     },
     {
       "game_id": "ucl-20261208-bru-nap",
@@ -5560,9 +5574,9 @@
       "leg": null,
       "date": "2026-12-08",
       "start_time": "2026-12-08T20:00:00Z",
-      "status": "scheduled",
+      "status": "final",
       "status_detail": null,
-      "period": null,
+      "period": 2,
       "clock": null,
       "home_team": {
         "team_id": "soccer-napoli",
@@ -5574,13 +5588,22 @@
         "name": "Club Brugge",
         "abbreviation": "BRU"
       },
-      "home_score": null,
-      "away_score": null,
-      "period_scores": null,
+      "home_score": 2,
+      "away_score": 1,
+      "period_scores": {
+        "home": [
+          1,
+          1
+        ],
+        "away": [
+          1,
+          0
+        ]
+      },
       "penalty_scores": null,
       "aggregate_scores": null,
-      "decided_in": null,
-      "winner": null,
+      "decided_in": "regulation",
+      "winner": "soccer-napoli",
       "venue": {
         "name": "Stadio Diego Armando Maradona",
         "city": "Napoli",
@@ -5589,7 +5612,7 @@
       },
       "neutral_site": false,
       "original_date": null,
-      "updated_at": "2026-10-28T04:01:32Z"
+      "updated_at": "2026-12-08T21:54:01Z"
     },
     {
       "game_id": "ucl-20261208-gal-aek",
@@ -5602,9 +5625,9 @@
       "leg": null,
       "date": "2026-12-08",
       "start_time": "2026-12-08T20:00:00Z",
-      "status": "scheduled",
+      "status": "final",
       "status_detail": null,
-      "period": null,
+      "period": 2,
       "clock": null,
       "home_team": {
         "team_id": "soccer-aek-athens",
@@ -5616,12 +5639,21 @@
         "name": "Galatasaray",
         "abbreviation": "GAL"
       },
-      "home_score": null,
-      "away_score": null,
-      "period_scores": null,
+      "home_score": 3,
+      "away_score": 3,
+      "period_scores": {
+        "home": [
+          1,
+          2
+        ],
+        "away": [
+          1,
+          2
+        ]
+      },
       "penalty_scores": null,
       "aggregate_scores": null,
-      "decided_in": null,
+      "decided_in": "regulation",
       "winner": null,
       "venue": {
         "name": "OPAP Arena",
@@ -5631,7 +5663,7 @@
       },
       "neutral_site": false,
       "original_date": null,
-      "updated_at": "2026-10-28T04:01:32Z"
+      "updated_at": "2026-12-08T22:03:30Z"
     },
     {
       "game_id": "ucl-20261208-mnc-bar",
@@ -5644,9 +5676,9 @@
       "leg": null,
       "date": "2026-12-08",
       "start_time": "2026-12-08T20:00:00Z",
-      "status": "scheduled",
+      "status": "final",
       "status_detail": null,
-      "period": null,
+      "period": 2,
       "clock": null,
       "home_team": {
         "team_id": "soccer-barcelona",
@@ -5658,13 +5690,22 @@
         "name": "Manchester City",
         "abbreviation": "MNC"
       },
-      "home_score": null,
-      "away_score": null,
-      "period_scores": null,
+      "home_score": 2,
+      "away_score": 1,
+      "period_scores": {
+        "home": [
+          1,
+          1
+        ],
+        "away": [
+          0,
+          1
+        ]
+      },
       "penalty_scores": null,
       "aggregate_scores": null,
-      "decided_in": null,
-      "winner": null,
+      "decided_in": "regulation",
+      "winner": "soccer-barcelona",
       "venue": {
         "name": "Spotify Camp Nou",
         "city": "Barcelona",
@@ -5673,7 +5714,7 @@
       },
       "neutral_site": false,
       "original_date": null,
-      "updated_at": "2026-10-28T04:01:32Z"
+      "updated_at": "2026-12-08T21:52:01Z"
     },
     {
       "game_id": "ucl-20261208-psg-avl",
@@ -5686,9 +5727,9 @@
       "leg": null,
       "date": "2026-12-08",
       "start_time": "2026-12-08T20:00:00Z",
-      "status": "scheduled",
+      "status": "final",
       "status_detail": null,
-      "period": null,
+      "period": 2,
       "clock": null,
       "home_team": {
         "team_id": "soccer-aston-villa",
@@ -5700,12 +5741,21 @@
         "name": "Paris Saint-Germain",
         "abbreviation": "PSG"
       },
-      "home_score": null,
-      "away_score": null,
-      "period_scores": null,
+      "home_score": 1,
+      "away_score": 1,
+      "period_scores": {
+        "home": [
+          1,
+          0
+        ],
+        "away": [
+          0,
+          1
+        ]
+      },
       "penalty_scores": null,
       "aggregate_scores": null,
-      "decided_in": null,
+      "decided_in": "regulation",
       "winner": null,
       "venue": {
         "name": "Villa Park",
@@ -5715,7 +5765,7 @@
       },
       "neutral_site": false,
       "original_date": null,
-      "updated_at": "2026-10-28T04:01:32Z"
+      "updated_at": "2026-12-08T21:52:31Z"
     },
     {
       "game_id": "ucl-20261208-rbl-man",
@@ -5728,9 +5778,9 @@
       "leg": null,
       "date": "2026-12-08",
       "start_time": "2026-12-08T20:00:00Z",
-      "status": "scheduled",
+      "status": "final",
       "status_detail": null,
-      "period": null,
+      "period": 2,
       "clock": null,
       "home_team": {
         "team_id": "soccer-manchester-united",
@@ -5742,12 +5792,21 @@
         "name": "RB Leipzig",
         "abbreviation": "RBL"
       },
-      "home_score": null,
-      "away_score": null,
-      "period_scores": null,
+      "home_score": 1,
+      "away_score": 1,
+      "period_scores": {
+        "home": [
+          1,
+          0
+        ],
+        "away": [
+          0,
+          1
+        ]
+      },
       "penalty_scores": null,
       "aggregate_scores": null,
-      "decided_in": null,
+      "decided_in": "regulation",
       "winner": null,
       "venue": {
         "name": "Old Trafford",
@@ -5757,7 +5816,7 @@
       },
       "neutral_site": false,
       "original_date": null,
-      "updated_at": "2026-10-28T04:01:32Z"
+      "updated_at": "2026-12-08T21:52:01Z"
     },
     {
       "game_id": "ucl-20261208-scp-roma",
@@ -5770,9 +5829,9 @@
       "leg": null,
       "date": "2026-12-08",
       "start_time": "2026-12-08T20:00:00Z",
-      "status": "scheduled",
+      "status": "final",
       "status_detail": null,
-      "period": null,
+      "period": 2,
       "clock": null,
       "home_team": {
         "team_id": "soccer-as-roma",
@@ -5784,12 +5843,21 @@
         "name": "Sporting CP",
         "abbreviation": "SCP"
       },
-      "home_score": null,
-      "away_score": null,
-      "period_scores": null,
+      "home_score": 0,
+      "away_score": 0,
+      "period_scores": {
+        "home": [
+          0,
+          0
+        ],
+        "away": [
+          0,
+          0
+        ]
+      },
       "penalty_scores": null,
       "aggregate_scores": null,
-      "decided_in": null,
+      "decided_in": "regulation",
       "winner": null,
       "venue": {
         "name": "Olimpico",
@@ -5799,7 +5867,7 @@
       },
       "neutral_site": false,
       "original_date": null,
-      "updated_at": "2026-10-28T04:01:32Z"
+      "updated_at": "2026-12-08T21:55:01Z"
     },
     {
       "game_id": "ucl-20261208-slp-mun",
@@ -5812,9 +5880,9 @@
       "leg": null,
       "date": "2026-12-08",
       "start_time": "2026-12-08T20:00:00Z",
-      "status": "scheduled",
+      "status": "final",
       "status_detail": null,
-      "period": null,
+      "period": 2,
       "clock": null,
       "home_team": {
         "team_id": "soccer-bayern-munich",
@@ -5826,13 +5894,22 @@
         "name": "Slavia Prague",
         "abbreviation": "SLP"
       },
-      "home_score": null,
-      "away_score": null,
-      "period_scores": null,
+      "home_score": 3,
+      "away_score": 5,
+      "period_scores": {
+        "home": [
+          1,
+          2
+        ],
+        "away": [
+          3,
+          2
+        ]
+      },
       "penalty_scores": null,
       "aggregate_scores": null,
-      "decided_in": null,
-      "winner": null,
+      "decided_in": "regulation",
+      "winner": "soccer-slavia-prague",
       "venue": {
         "name": "Allianz Arena",
         "city": "München",
@@ -5841,7 +5918,7 @@
       },
       "neutral_site": false,
       "original_date": null,
-      "updated_at": "2026-10-28T04:01:32Z"
+      "updated_at": "2026-12-08T21:52:31Z"
     },
     {
       "game_id": "ucl-20261209-como-bet",
@@ -5854,9 +5931,9 @@
       "leg": null,
       "date": "2026-12-09",
       "start_time": "2026-12-09T17:45:00Z",
-      "status": "scheduled",
+      "status": "final",
       "status_detail": null,
-      "period": null,
+      "period": 2,
       "clock": null,
       "home_team": {
         "team_id": "soccer-real-betis",
@@ -5868,12 +5945,21 @@
         "name": "Como",
         "abbreviation": "COMO"
       },
-      "home_score": null,
-      "away_score": null,
-      "period_scores": null,
+      "home_score": 0,
+      "away_score": 0,
+      "period_scores": {
+        "home": [
+          0,
+          0
+        ],
+        "away": [
+          0,
+          0
+        ]
+      },
       "penalty_scores": null,
       "aggregate_scores": null,
-      "decided_in": null,
+      "decided_in": "regulation",
       "winner": null,
       "venue": {
         "name": "Estadio La Cartuja",
@@ -5883,7 +5969,7 @@
       },
       "neutral_site": false,
       "original_date": null,
-      "updated_at": "2026-10-28T04:01:32Z"
+      "updated_at": "2026-12-09T19:41:01Z"
     },
     {
       "game_id": "ucl-20261209-shk-slb",
@@ -5896,9 +5982,9 @@
       "leg": null,
       "date": "2026-12-09",
       "start_time": "2026-12-09T17:45:00Z",
-      "status": "scheduled",
+      "status": "final",
       "status_detail": null,
-      "period": null,
+      "period": 2,
       "clock": null,
       "home_team": {
         "team_id": "soccer-slovan-bratislava",
@@ -5910,13 +5996,22 @@
         "name": "Shakhtar Donetsk",
         "abbreviation": "SHK"
       },
-      "home_score": null,
-      "away_score": null,
-      "period_scores": null,
+      "home_score": 0,
+      "away_score": 3,
+      "period_scores": {
+        "home": [
+          0,
+          0
+        ],
+        "away": [
+          1,
+          2
+        ]
+      },
       "penalty_scores": null,
       "aggregate_scores": null,
-      "decided_in": null,
-      "winner": null,
+      "decided_in": "regulation",
+      "winner": "soccer-shakhtar-donetsk",
       "venue": {
         "name": "Národny Futbalovy Stadión",
         "city": "Bratislava",
@@ -5925,7 +6020,7 @@
       },
       "neutral_site": false,
       "original_date": null,
-      "updated_at": "2026-10-28T04:01:32Z"
+      "updated_at": "2026-12-09T19:35:01Z"
     },
     {
       "game_id": "ucl-20261209-atm-psv",
@@ -5938,9 +6033,9 @@
       "leg": null,
       "date": "2026-12-09",
       "start_time": "2026-12-09T20:00:00Z",
-      "status": "scheduled",
+      "status": "final",
       "status_detail": null,
-      "period": null,
+      "period": 2,
       "clock": null,
       "home_team": {
         "team_id": "soccer-psv-eindhoven",
@@ -5952,12 +6047,21 @@
         "name": "Atlético Madrid",
         "abbreviation": "ATM"
       },
-      "home_score": null,
-      "away_score": null,
-      "period_scores": null,
+      "home_score": 1,
+      "away_score": 1,
+      "period_scores": {
+        "home": [
+          0,
+          1
+        ],
+        "away": [
+          1,
+          0
+        ]
+      },
       "penalty_scores": null,
       "aggregate_scores": null,
-      "decided_in": null,
+      "decided_in": "regulation",
       "winner": null,
       "venue": {
         "name": "Philips Stadion",
@@ -5967,7 +6071,7 @@
       },
       "neutral_site": false,
       "original_date": null,
-      "updated_at": "2026-10-28T04:01:32Z"
+      "updated_at": "2026-12-09T21:55:01Z"
     },
     {
       "game_id": "ucl-20261209-bodo-rcl",
@@ -5980,9 +6084,9 @@
       "leg": null,
       "date": "2026-12-09",
       "start_time": "2026-12-09T20:00:00Z",
-      "status": "scheduled",
+      "status": "final",
       "status_detail": null,
-      "period": null,
+      "period": 2,
       "clock": null,
       "home_team": {
         "team_id": "soccer-lens",
@@ -5994,13 +6098,22 @@
         "name": "Bodo/Glimt",
         "abbreviation": "BODO"
       },
-      "home_score": null,
-      "away_score": null,
-      "period_scores": null,
+      "home_score": 4,
+      "away_score": 0,
+      "period_scores": {
+        "home": [
+          2,
+          2
+        ],
+        "away": [
+          0,
+          0
+        ]
+      },
       "penalty_scores": null,
       "aggregate_scores": null,
-      "decided_in": null,
-      "winner": null,
+      "decided_in": "regulation",
+      "winner": "soccer-lens",
       "venue": {
         "name": "Stade Bollaert-Delelis",
         "city": "Lens",
@@ -6009,7 +6122,7 @@
       },
       "neutral_site": false,
       "original_date": null,
-      "updated_at": "2026-10-28T04:01:32Z"
+      "updated_at": "2026-12-09T21:51:31Z"
     },
     {
       "game_id": "ucl-20261209-fcp-liv",
@@ -6022,9 +6135,9 @@
       "leg": null,
       "date": "2026-12-09",
       "start_time": "2026-12-09T20:00:00Z",
-      "status": "scheduled",
+      "status": "final",
       "status_detail": null,
-      "period": null,
+      "period": 2,
       "clock": null,
       "home_team": {
         "team_id": "soccer-liverpool",
@@ -6036,13 +6149,22 @@
         "name": "FC Porto",
         "abbreviation": "FCP"
       },
-      "home_score": null,
-      "away_score": null,
-      "period_scores": null,
+      "home_score": 1,
+      "away_score": 2,
+      "period_scores": {
+        "home": [
+          0,
+          1
+        ],
+        "away": [
+          0,
+          2
+        ]
+      },
       "penalty_scores": null,
       "aggregate_scores": null,
-      "decided_in": null,
-      "winner": null,
+      "decided_in": "regulation",
+      "winner": "soccer-fc-porto",
       "venue": {
         "name": "Anfield",
         "city": "Liverpool",
@@ -6051,7 +6173,7 @@
       },
       "neutral_site": false,
       "original_date": null,
-      "updated_at": "2026-10-28T04:01:32Z"
+      "updated_at": "2026-12-09T21:53:01Z"
     },
     {
       "game_id": "ucl-20261209-fen-las",
@@ -6064,9 +6186,9 @@
       "leg": null,
       "date": "2026-12-09",
       "start_time": "2026-12-09T20:00:00Z",
-      "status": "scheduled",
+      "status": "final",
       "status_detail": null,
-      "period": null,
+      "period": 2,
       "clock": null,
       "home_team": {
         "team_id": "soccer-lask-linz",
@@ -6078,12 +6200,21 @@
         "name": "Fenerbahce",
         "abbreviation": "FEN"
       },
-      "home_score": null,
-      "away_score": null,
-      "period_scores": null,
+      "home_score": 2,
+      "away_score": 2,
+      "period_scores": {
+        "home": [
+          0,
+          2
+        ],
+        "away": [
+          1,
+          1
+        ]
+      },
       "penalty_scores": null,
       "aggregate_scores": null,
-      "decided_in": null,
+      "decided_in": "regulation",
       "winner": null,
       "venue": {
         "name": "Raiffeisen Arena (Linz)",
@@ -6093,7 +6224,7 @@
       },
       "neutral_site": false,
       "original_date": null,
-      "updated_at": "2026-10-28T04:01:32Z"
+      "updated_at": "2026-12-09T21:52:01Z"
     },
     {
       "game_id": "ucl-20261209-int-dor",
@@ -6106,9 +6237,9 @@
       "leg": null,
       "date": "2026-12-09",
       "start_time": "2026-12-09T20:00:00Z",
-      "status": "scheduled",
+      "status": "final",
       "status_detail": null,
-      "period": null,
+      "period": 2,
       "clock": null,
       "home_team": {
         "team_id": "soccer-borussia-dortmund",
@@ -6120,13 +6251,22 @@
         "name": "Internazionale",
         "abbreviation": "INT"
       },
-      "home_score": null,
-      "away_score": null,
-      "period_scores": null,
+      "home_score": 2,
+      "away_score": 1,
+      "period_scores": {
+        "home": [
+          0,
+          2
+        ],
+        "away": [
+          1,
+          0
+        ]
+      },
       "penalty_scores": null,
       "aggregate_scores": null,
-      "decided_in": null,
-      "winner": null,
+      "decided_in": "regulation",
+      "winner": "soccer-borussia-dortmund",
       "venue": {
         "name": "Signal Iduna Park",
         "city": "Aue",
@@ -6135,7 +6275,7 @@
       },
       "neutral_site": false,
       "original_date": null,
-      "updated_at": "2026-10-28T04:01:32Z"
+      "updated_at": "2026-12-09T21:58:31Z"
     },
     {
       "game_id": "ucl-20261209-lill-vfb",
@@ -6148,9 +6288,9 @@
       "leg": null,
       "date": "2026-12-09",
       "start_time": "2026-12-09T20:00:00Z",
-      "status": "scheduled",
+      "status": "final",
       "status_detail": null,
-      "period": null,
+      "period": 2,
       "clock": null,
       "home_team": {
         "team_id": "soccer-vfb-stuttgart",
@@ -6162,13 +6302,22 @@
         "name": "Lille",
         "abbreviation": "LILL"
       },
-      "home_score": null,
-      "away_score": null,
-      "period_scores": null,
+      "home_score": 0,
+      "away_score": 1,
+      "period_scores": {
+        "home": [
+          0,
+          0
+        ],
+        "away": [
+          1,
+          0
+        ]
+      },
       "penalty_scores": null,
       "aggregate_scores": null,
-      "decided_in": null,
-      "winner": null,
+      "decided_in": "regulation",
+      "winner": "soccer-lille",
       "venue": {
         "name": "MHPArena",
         "city": "Stuttgart",
@@ -6177,7 +6326,7 @@
       },
       "neutral_site": false,
       "original_date": null,
-      "updated_at": "2026-10-28T04:01:32Z"
+      "updated_at": "2026-12-09T21:52:30Z"
     },
     {
       "game_id": "ucl-20261209-rma-ars",
@@ -6190,9 +6339,9 @@
       "leg": null,
       "date": "2026-12-09",
       "start_time": "2026-12-09T20:00:00Z",
-      "status": "scheduled",
+      "status": "final",
       "status_detail": null,
-      "period": null,
+      "period": 2,
       "clock": null,
       "home_team": {
         "team_id": "soccer-arsenal",
@@ -6204,13 +6353,22 @@
         "name": "Real Madrid",
         "abbreviation": "RMA"
       },
-      "home_score": null,
-      "away_score": null,
-      "period_scores": null,
+      "home_score": 2,
+      "away_score": 4,
+      "period_scores": {
+        "home": [
+          2,
+          0
+        ],
+        "away": [
+          4,
+          0
+        ]
+      },
       "penalty_scores": null,
       "aggregate_scores": null,
-      "decided_in": null,
-      "winner": null,
+      "decided_in": "regulation",
+      "winner": "soccer-real-madrid",
       "venue": {
         "name": "Emirates Stadium",
         "city": "London",
@@ -6219,7 +6377,7 @@
       },
       "neutral_site": false,
       "original_date": null,
-      "updated_at": "2026-10-28T04:01:32Z"
+      "updated_at": "2026-12-09T21:55:01Z"
     },
     {
       "game_id": "ucl-20270119-atm-bodo",
